@@ -1,9 +1,9 @@
 # Scaling
-The sound file has to be saved as wav with a 32 bit depth and a sampling rate of 16 kHz.
+The sound file has to be saved in wav format with a 32 bit depth and a sampling rate of 16 kHz (based on the used features/processing).
 For FADE, a level of 130 dB SPL is equal to 0 dB FS. 
 Scale your signals according to that (e.g. to -65 dB FS for 65 dB SPL).
 Place the speech files in the source/speech directory of your project.
-Place the noise filel in the source/noise directory of your project.
+Place the noise file(s) in the source/noise directory of your project.
 
 # Labeling
 Each word in a sentence has to be represented in the name of the sound file, this follows a logic
