@@ -1,0 +1,131 @@
+how to install fade on Ubuntu 20.04.2 LTS (GNU/Linux 5.8.0-44-generic x86_64)
+* created 2021 by max
+* credits to david
+
+= install git, build-essential, octave, gawk
+
+  sudo apt install git build-essential octave octave-signal octave-general octave-control liboctave-dev gawk
+
+set up .ocataverc:
+
+  tee -a ~/.octaverc <<EOF
+  # ~/.octaverc
+  pkg load signal
+  pkg load control
+  pkg load general
+  graphics_toolkit gnuplot
+  EOF
+
+= install FADE
+
+clone the repository
+  git clone https://github.com/m-r-s/fade ~/fade
+
+read the README
+  cd ~/fade
+  less README
+
+install fade by adding its location to PATH
+set PATH in .profile or .bashrc so that PATH is set up correctly
+use an editor (e.g., vim or nano)
+  nano ~/.profile
+add the following lines:
+
+  # set PATH so it includes FADE
+  [ -d "$HOME/fade" ] && PATH="$HOME/fade:$PATH"
+
+  # set PATH so it includes FADE examples
+  [ -d "$HOME/fade/examples" ] && PATH="$HOME/fade/examples:$PATH"
+
+  # set PATH so it includes binaries
+  [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
+
+
+log out, log in or reboot
+  sudo reboot
+
+check if fade was added to PATH
+  echo $PATH
+
+= install HTK3
+
+download tar and the checksum from http://htk.eng.cam.ac.uk/
+* HTK-3.5.beta-2.tar.gz
+* HTK-3.5.beta-2.tar.gz.md5
+
+check for integrity
+  md5sum -c HTK-3.5.beta-2.tar.gz.md5
+  ->HTK-3.5.beta-2.tar.gz: OK
+
+remove any existing folder "htk/" (tar extract doesnt delete the folder befor replacing contet)
+  [ -d "htk" ] && rm -r htk/
+
+extract tar file
+  tar -xzf HTK-3.5.beta-2.tar.gz
+
+cd inside htk-folder
+  cd htk/
+
+content should look like this
+* HLMTools/
+* HTKLib/
+* HTKTools/
+* LICENSE*
+* README
+* samples/
+
+look at the the README
+  less README
+
+make sure you have the dependencies
+  sudo apt install make gcc-multilib libx11-dev:i386
+
+compile and build HTKLib
+  cd HTKLib
+  make -f MakefileCPU all
+  make -f MakefileCPU install
+
+compile and build HTKToos
+  cd ../HTKTools
+  make -f MakefileCPU all
+  make -f MakefileCPU install
+
+check if the binaries have been created
+  cd ../bin.cpu
+  ./HVite
+should start up HVite and show options
+
+copy executables from bin.cpu to fade
+  mkdir ~/fade/bin
+  cp ./* ~/fade/bin
+
+install HTKTools by adding its location to PATH
+* set PATH in .profile or in .bashrc so that PATH is set up correctly
+* use an editor (e.g., vim or nano)
+  nano ~/.profile
+
+add the following lines:
+
+  # set PATH so it includes HTKTools for FADE
+  [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
+
+check if the execuatables can be found by the system
+  cd ~
+  HVite
+should start up HVite and show options
+
+
+= check if FADE is up and running
+
+from your desktop call:
+
+  fade test corpus-stimulus
+  complete_project.sh test
+
+returns
+
+  .............................................................
+  .......lots of it............................................
+  .............................................................
+
+you should find a plot in "test/figures" after the simulation is finished
