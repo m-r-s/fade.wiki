@@ -60,7 +60,7 @@ check for integrity
 remove any existing folder "htk/" (tar extract doesnt delete the folder befor replacing contet)
   [ -d "htk" ] && rm -r htk/
 
-extract tar file
+extract tar file (location of your choosing)
   tar -xzf HTK-3.5.beta-2.tar.gz
 
 cd inside htk-folder
@@ -109,7 +109,7 @@ add the following lines:
   # set PATH so it includes HTKTools for FADE
   [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
 
-check if the execuatables can be found by the system
+check if the execuatables can be found by the system (after reboot)
   cd ~
   HVite
 should start up HVite and show options
