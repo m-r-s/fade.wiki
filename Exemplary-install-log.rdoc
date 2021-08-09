@@ -60,7 +60,7 @@ check for integrity
 remove any existing folder "htk/" (tar extract doesnt delete the folder befor replacing contet)
   [ -d "htk" ] && rm -r htk/
 
-extract tar file (location of your choosing)
+extract tar file (location of your choosing, can be deleted after compilation)
   tar -xzf HTK-3.5.beta-2.tar.gz
 
 cd inside htk-folder
