@@ -85,6 +85,11 @@ compile and build HTKLib
   make -f MakefileCPU all
   make -f MakefileCPU install
 
+In case you want to optimize using CFLAGS, make sure makeFile is using the override directive when defining the variable CFLAGS (see https://www.gnu.org/software/make/manual/html_node/Override-Directive.html) and pass CFLAGS as command argument like:
+
+  make CFLAGS="-march=native -Ofast" -f MakefileCPU all
+
+
 compile and build HTKToos
   cd ../HTKTools
   make -f MakefileCPU all
