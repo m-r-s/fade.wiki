@@ -26,6 +26,7 @@ read the README
   less README
 
 install fade by adding its location to PATH
+this steps also adds the (not yet compiled, see below) binaries of the HTK-toolbox to PATH.
 set PATH in .profile or .bashrc so that PATH is set up correctly
 use an editor (e.g., vim or nano)
   nano ~/.profile
@@ -104,16 +105,6 @@ should start up HVite and show options
 copy executables from bin.cpu to fade
   mkdir ~/fade/bin
   cp ./* ~/fade/bin
-
-install HTKTools by adding its location to PATH
-* set PATH in .profile or in .bashrc so that PATH is set up correctly
-* use an editor (e.g., vim or nano)
-  nano ~/.profile
-
-add the following lines:
-
-  # set PATH so it includes HTKTools for FADE
-  [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
 
 check if the execuatables can be found by the system (after reboot)
   cd ~
