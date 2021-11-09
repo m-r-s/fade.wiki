@@ -82,6 +82,7 @@ make sure you have the dependencies
 
 compile and build HTKLib
   cd HTKLib
+  # if you want to optimize for performance first read below
   make -f MakefileCPU all
   make -f MakefileCPU install
 
