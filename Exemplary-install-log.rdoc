@@ -25,9 +25,9 @@ read the README
   cd ~/fade
   less README
 
-install fade by adding its location to PATH
-this steps also adds the (not yet compiled, see below) binaries of the HTK-toolbox to PATH.
-set PATH in .profile or .bashrc so that PATH is set up correctly
+install fade by adding its location to PATH.
+This step also adds the (not yet compiled, see below) binaries of the HTK-toolbox to PATH.
+To do so, set PATH in .profile or .bashrc so that PATH is set up correctly
 use an editor (e.g., vim or nano)
   nano ~/.profile
 add the following lines:
