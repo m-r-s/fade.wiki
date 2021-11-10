@@ -135,10 +135,10 @@ check how much RAM you have installed
 
 make more RAM available as under /dev/shm/ (Example here 10Gb)
 use an editor (e.g., vim or nano)
-  nano ~/.profile
-add or edit the following lines:
+  sudo nano /etc/fstab
+edit (or add if not alailable) the following lines:
 
   none /dev/shm tmpfs defaults,size=10G 0 0.
 
 remount your /dev/shm
-  mount /dev/shm
+  sudo mount /dev/shm
