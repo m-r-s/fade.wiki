@@ -138,7 +138,7 @@ use an editor (e.g., vim or nano)
   sudo nano /etc/fstab
 edit (or add if not alailable) the following lines:
 
-  none /dev/shm tmpfs defaults,size=10G 0 0.
+  none /dev/shm tmpfs defaults,size=10G 0 0
 
 remount your /dev/shm
   sudo mount /dev/shm
