@@ -133,6 +133,10 @@ check how much RAM you have installed
 
   free -h
 
+check how much RAM is currently used as shared memory
+
+  df -h
+
 make more RAM available as under /dev/shm/ (Example here 10Gb)
 use an editor (e.g., vim or nano)
   sudo nano /etc/fstab
