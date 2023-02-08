@@ -23,7 +23,7 @@ clone the repository
 
 read the README
   cd ~/fade
-  less README
+  less README.md
 
 install fade by adding its location to PATH.
 This step also adds the (not yet compiled, see below) binaries of the HTK-toolbox to PATH.
@@ -41,8 +41,10 @@ add the following lines:
   # set PATH so it includes binaries
   [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
 
+reload ~/.profile
+  . ~/.profile
 
-log out, log in or reboot
+alternatively log out, log in or reboot (achieves the same thing)
   sudo reboot
 
 check if fade was added to PATH
