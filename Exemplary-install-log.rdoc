@@ -41,12 +41,6 @@ add the following lines:
   # set PATH so it includes binaries
   [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
 
-reload ~/.profile
-  . ~/.profile
-
-alternatively log out, log in or reboot (achieves the same thing)
-  sudo reboot
-
 check if fade was added to PATH
   echo $PATH
 
@@ -107,6 +101,10 @@ should start up HVite and show options
 copy executables from bin.cpu to fade
   mkdir ~/fade/bin
   cp ./* ~/fade/bin
+
+
+reload ~/.profile to make all skripts an programms in the fade directory discoverable
+  . ~/.profile
 
 check if the execuatables can be found by the system (after reboot)
   cd ~
