@@ -80,7 +80,7 @@ look at the the README
 make sure you have the dependencies
   sudo apt install make gcc-multilib libx11-dev:i386
 
-if you can not install (({libx11-dev:i386})) enable i386 architecture
+if you can not install libx11-dev:i386 enable i386 architecture
   dpkg --add-architecture i386
   apt-get update
 
