@@ -42,7 +42,7 @@ add the following lines:
   [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
 
 reload profile
-  source ~/-profile
+  source ~/.profile
 
 check if fade was added to PATH
   echo $PATH
