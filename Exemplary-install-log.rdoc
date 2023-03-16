@@ -41,6 +41,9 @@ add the following lines:
   # set PATH so it includes binaries
   [ -d "$HOME/fade/bin" ] && PATH="$HOME/fade/bin:$PATH"
 
+reload profile
+  source ~/-profile
+
 check if fade was added to PATH
   echo $PATH
 
